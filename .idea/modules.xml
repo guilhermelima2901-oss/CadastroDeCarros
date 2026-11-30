@@ -2,6 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/../ExercEbacCadastroCarros/ExercEbacCadastroCarros.iml" filepath="$PROJECT_DIR$/../ExercEbacCadastroCarros/ExercEbacCadastroCarros.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../OrientacaoAobjetos/OrientacaoAobjetos.iml" filepath="$PROJECT_DIR$/../OrientacaoAobjetos/OrientacaoAobjetos.iml" />
       <module fileurl="file://$PROJECT_DIR$/matrizes.iml" filepath="$PROJECT_DIR$/matrizes.iml" />
       <module fileurl="file://$PROJECT_DIR$/pratica/pratica.iml" filepath="$PROJECT_DIR$/pratica/pratica.iml" />
     </modules>
